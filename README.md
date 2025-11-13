@@ -35,8 +35,8 @@ Built using HTML and CSS, it provides a visually appealing, responsive, and info
 ⚙️ How to Run
 
 1.Download or Clone this repository
-git clone https://github.com/MeghanaV29/chhattisgarh-tourism.git
-cd chhattisgarh-tourism
+git clone https://github.com/MeghanaV29/Tourism-Website-frontend
+
 2. Open the project folder and double-click on
 index.html
 The website will open in your default browser.
