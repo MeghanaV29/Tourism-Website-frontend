@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chhattisgarh Tourism - Incredible Chhattisgarh</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+      <header class="header">
+        <div class="container">
+            <div class="header-main">
+                 <div class="logo">
+                    <img src="/Tourism images/logo-light.png">
+                    <!-- <div class="logo-text">
+                        <h2>Chhattisgarh Tourism</h2>
+                        <p>Incredible Chhattisgarh</p>
+                    </div> -->
+                </div> 
+                
+                <!-- navbar -->
+                 <nav>
+                    <input type="checkbox" id="menu-toggle" class="menu-toggle">
+                    <label for="menu-toggle" class="menu-icon">
+                        <span></span>
+                        <span></span>
+                    </label>
+                    
+                    <ul class="nav-menu">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#culture">Culture</a></li>
+                        <li> <a href="#destinations">Destinations</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section with CSS Animation -->
+    <section class="hero" id="home">
+        <div class="hero-slider">
+            <input type="radio" name="slide" id="slide1" checked>
+            <input type="radio" name="slide" id="slide2">
+            <input type="radio" name="slide" id="slide3">
+            
+            <div class="slide slide1">
+            
+                <div class="hero-content">
+                    <h2>Discover Incredible Chhattisgarh</h2>
+                    <p>Experience the rich heritage, pristine forests, magnificent waterfalls, and vibrant tribal culture of India's heart</p>
+                    <a href="#destinations" class="cta-button">Explore Now</a>
+                </div>
+            </div>
+            
+            <div class="slide slide2">
+               
+                <div class="hero-content">
+                    <h2>Majestic Waterfalls</h2>
+                    <p>Witness the breathtaking beauty of Chitrakote Falls, known as the Niagara of India</p>
+                    <a href="#destinations" class="cta-button">Discover More</a>
+                </div>
+            </div>
+            
+            <div class="slide slide3">
+                
+                <div class="hero-content">
+                    <h2>Rich Cultural Heritage</h2>
+                    <p>Explore ancient temples, tribal traditions, and archaeological wonders</p>
+                    <a href="#culture" class="cta-button">Learn More</a>
+                </div>
+            </div>
+            
+            <div class="slider-controls">
+                <label for="slide1" class="control-btn"></label>
+                <label for="slide2" class="control-btn"></label>
+                <label for="slide3" class="control-btn"></label>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Info Bar -->
+    <section class="quick-info">
+        <div class="container">
+            <div class="info-grid">
+                <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h3>50+ Destinations</h3>
+                    <p>Explore diverse locations</p>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Safe Travel</h3>
+                    <p>Secure & comfortable journey</p>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-clock"></i>
+                    <h3>24/7 Support</h3>
+                    <p>Round the clock assistance</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Destinations Section -->
+    <section class="destinations" id="destinations">
+        <div class="container">
+            <div class="section-title">
+                <h2>Popular Destinations</h2>
+                <p>Explore the most beautiful and culturally significant places in Chhattisgarh</p>
+            </div>
+            <div class="destinations-grid">
+                  <div class="flip-card">
+  <div class="flip-card-inner" id="Chitrakote-card">
+    <div class="flip-card-front">
+      <img src="/Tourism images/Chitrakote.jpeg" alt="Chitrakote Waterfalls">
+      <div class="overlay">
+        <h3>Chitrakote Waterfalls</h3>
+        <button onclick="flipCard('Chitrakote-card')">Explore <i class="fas fa-arrow-right"></i></button>
+      </div>
+    </div>
+    <div class="flip-card-back">
+      <h3>About Chitrakote Falls</h3>
+      <p>Known as the "Niagara of India", this magnificent waterfall is a breathtaking natural wonder.</p>
+      <button onclick="flipCard('Chitrakote-card')"><i class="fas fa-arrow-left"></i> Go Back</button>
+    </div>
+  </div>
+</div>
+
+                <div class="flip-card">
+  <div class="flip-card-inner" id="kanger-card">
+    <div class="flip-card-front">
+      <img src="/Tourism images/kanger-valley.jpg" alt="Kanger Valley National Park">
+      <div class="overlay">
+        <h3>Kanger Valley National Park</h3>
+        <button onclick="flipCard('kanger-card')">Explore <i class="fas fa-arrow-right"></i></button>
+      </div>
+    </div>
+    <div class="flip-card-back">
+      <h3>About Kanger Valley</h3>
+      <p>A biodiversity hotspot with unique limestone caves and diverse wildlife species. One of the finest natural destinations in Chhattisgarh.</p>
+      <button onclick="flipCard('kanger-card')"><i class="fas fa-arrow-left"></i> Go Back</button>
+    </div>
+  </div>
+</div>
+
+ <div class="flip-card">
+  <div class="flip-card-inner" id="Bhoramdeo-card">
+    <div class="flip-card-front">
+      <img src="/Tourism images/Bhoramdeo_Temple.jpg" alt="Bhoramdeo Temple">
+      <div class="overlay">
+        <h3>Bhoramdeo Temple</h3>
+        <button onclick="flipCard('Bhoramdeo-card')">Explore <i class="fas fa-arrow-right"></i></button>
+      </div>
+    </div>
+    <div class="flip-card-back">
+      <h3>About Bhoramdeo Temple</h3>
+      <p>Ancient temple complex showcasing exquisite architecture and spiritual significance.</p>
+      <button onclick="flipCard('Bhoramdeo-card')"> <i class="fas fa-arrow-left"></i> Go Back</button>
+    </div>
+  </div>
+</div>
+
+<div class="flip-card">
+  <div class="flip-card-inner" id="Tirathgarh-card">
+    <div class="flip-card-front">
+      <img src="/Tourism images/Tirathgarh.jpg" alt="Tirathgarh Waterfalls">
+      <div class="overlay">
+        <h3>Tirathgarh Waterfalls</h3>
+        <button onclick="flipCard('Tirathgarh-card')">Explore <i class="fas fa-arrow-right"></i></button>
+      </div>
+    </div>
+    <div class="flip-card-back">
+      <h3>About Tirathgarh Waterfalls</h3>
+      <p>Multi-tiered waterfall surrounded by dense forests, perfect for nature lovers.</p>
+      <button onclick="flipCard('Tirathgarh-card')"> <i class="fas fa-arrow-left"></i> Go Back</button>
+    </div>
+  </div>
+</div>       
+
+           <div class="flip-card">
+  <div class="flip-card-inner" id="Barnawapara-card">
+    <div class="flip-card-front">
+      <img src="/Tourism images/barnawapara wildlife sanctuary.jpg" alt="Barnawapara Wildlife Sanctuary">
+      <div class="overlay">
+        <h3>Barnawapara Wildlife Sanctuary</h3>
+        <button onclick="flipCard('Barnawapara-card')">Explore <i class="fas fa-arrow-right"></i></button>
+      </div>
+    </div>
+    <div class="flip-card-back">
+      <h3>About Barnawapara Wildlife Sanctuary</h3>
+      <p>Home to diverse flora and fauna, ideal for wildlife photography and safaris.</p>
+      <button onclick="flipCard('Barnawapara-card')"> <i class="fas fa-arrow-left"></i> Go Back</button>
+    </div>
+  </div>
+</div>   
+
+    <div class="flip-card">
+  <div class="flip-card-inner" id="Sirpur-card">
+    <div class="flip-card-front">
+      <img src="/Tourism images/Sirpur.JPG" alt="Sirpur">
+      <div class="overlay">
+        <h3>Sirpur - An archaeological 'gold mine'</h3>
+        <button onclick="flipCard('Sirpur-card')">Explore <i class="fas fa-arrow-right"></i></button>
+      </div>
+    </div>
+    <div class="flip-card-back">
+      <h3>About Sirpur</h3>
+      <p>Archaeological site with ancient Buddhist and Hindu monuments dating back centuries.</p>
+      <button onclick="flipCard('Sirpur-card')"> <i class="fas fa-arrow-left"></i> Go Back</button>
+    </div>
+  </div>
+</div>   
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="section-title">
+                <h2>Why Visit Chhattisgarh</h2>
+                <p>Discover what makes Chhattisgarh a unique and unforgettable destination</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-monument"></i>
+                    </div>
+                    <h3>Rich Heritage</h3>
+                    <p>Explore ancient temples, historical monuments, and archaeological sites that tell the story of India's glorious past.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>Natural Beauty</h3>
+                    <p>Immerse yourself in lush forests, stunning waterfalls, and diverse wildlife sanctuaries across the state.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-masks-theater"></i>
+                    </div>
+                    <h3>Tribal Culture</h3>
+                    <p>Experience the vibrant traditions, folk dances, and authentic lifestyle of indigenous tribal communities.</p>
+                </div>
+            
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>Local Cuisine</h3>
+                    <p>Savor authentic Chhattisgarhi delicacies and traditional recipes passed down through generations.</p>
+                </div>
+    </section>
+
+    <!-- Video section -->
+     <section class="video" id="culture">
+  <div class="container">
+    <div class="section-title">
+      <h2>Beauty Of Chhattisgarh</h2>
+      <p>Discover what makes Chhattisgarh a unique and unforgettable destination</p>
+    </div>
+    <div class="video-embed">
+      <iframe width="100%" height="400"
+        src="https://www.youtube.com/embed/cfP3NkZxx2s"
+        title="YouTube video player" frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen>
+      </iframe>
+    </div>
+  </div> 
+ </section>
+
+
+    <!-- Tourism Statistics -->
+    <section class="statistics">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number">15+</div>
+                    <div class="stat-label">National Parks</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">100+</div>
+                    <div class="stat-label">Waterfalls</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">25+</div>
+                    <div class="stat-label">Ancient Temples</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Services</h2>
+                <p>Comprehensive tourism services to make your journey memorable</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-item">
+                    <div class="service-icon">
+                        <i class="fas fa-hotel"></i>
+                    </div>
+                    <h3>Accommodation</h3>
+                    <p>Comfortable stays from budget hotels to luxury resorts</p>
+                    <a href="#" class="service-link">Learn More</a>
+                </div>
+                
+                <div class="service-item">
+                    <div class="service-icon">
+                        <i class="fas fa-bus"></i>
+                    </div>
+                    <h3>Transportation</h3>
+                    <p>Reliable transport services for all your travel needs</p>
+                    <a href="#" class="service-link">Learn More</a>
+                </div>
+                
+                <div class="service-item">
+                    <div class="service-icon">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3>Guided Tours</h3>
+                    <p>Expert local guides for authentic cultural experiences</p>
+                    <a href="#" class="service-link">Learn More</a>
+                </div>
+                
+                <div class="service-item">
+                    <div class="service-icon">
+                        <i class="fas fa-clipboard-list"></i>
+                    </div>
+                    <h3>Tour Packages</h3>
+                    <p>Customized packages for families, groups, and solo travelers</p>
+                    <a href="#" class="service-link">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Stay Updated</h2>
+                <p>Subscribe to our newsletter for latest tourism updates and exclusive offers</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+  
+
+    <!-- new footer -->
+     <footer class="footer">
+  <div class="container">
+    <div class="footer-content">
+      
+      <!-- Left Column: Logo + Contact -->
+      <div class="footer-section contact">
+        <div class="footer-logo">
+          <img src="/Tourism images/logo-light.png" width="130" height="35" alt="CG Tourism Logo">
+        </div>
+        <div class="contact-item">
+          <i class="fas fa-map-marker-alt"></i>
+          <span>2nd floor, Udyog Bhawan, Ring Road no.1, Telibandha, Raipur (C.G)</span>
+        </div>
+        <div class="contact-item">
+          <i class="fas fa-phone"></i>
+          <span>+91-771-2234567</span>
+        </div>
+        <div class="contact-item">
+          <i class="fas fa-envelope"></i>
+          <span>info@cgtourism.gov.in</span>
+        </div>
+      </div>
+
+      <!-- Center Column: Quick Links -->
+      <div class="footer-section links">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#destinations">Destinations</a></li>
+          <li><a href="#culture">Culture</a></li>
+          <li><a href="#services">Services</a></li>
+        </ul>
+      </div>
+    
+      <!-- Right Column: Tourist Info -->
+      <div class="footer-section links">
+        <h3>Tourist Information</h3>
+        <ul>
+          <li><a href="#">Accommodation</a></li>
+          <li><a href="#">Transportation</a></li>
+          <li><a href="#">Tour Packages</a></li>
+          <li><a href="#">Emergency Contacts</a></li>
+        </ul>
+      </div>
+      
+    </div>
+  </div>
+      <footer class=" footer-bottom">
+               <div class="footer-social">
+                  <a href="#"><i class="fab fa-facebook"></i></a>
+                  <a href="#"><i class="fab fa-twitter"></i></a>
+                  <a href="#"><i class="fab fa-instagram"></i></a>
+                  <a href="#"><i class="fab fa-youtube"></i></a>
+                   
+                  <span></span>
+                <p>&copy;2025 Chhattisgarh Tourism Board. All rights reserved.</p>
+            </div>
+</footer>
+
+     <!-- Back to Top (CSS Only) --> 
+    <a href="#home" class="back-to-top">
+        <i class="fas fa-chevron-up"></i>
+    </a>
+    <script>
+    function flipCard(cardId) {
+    const card = document.getElementById(cardId).parentElement;
+    card.classList.toggle("flipped");
+  }
+</script>
+
+</body>
+</html>
